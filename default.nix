@@ -1,6 +1,7 @@
 {
   stdenv,
   hugo,
+  dart-sass,
   blog_src ? builtins.fetchGit ./.,
 }:
 
@@ -10,7 +11,10 @@ stdenv.mkDerivation {
 
   src = blog_src;
 
-  nativeBuildInputs = [ hugo ];
+  nativeBuildInputs = [
+    hugo
+    dart-sass
+  ];
 
   buildPhase = ''
     hugo
