@@ -39,3 +39,30 @@ other = "Di seguito troverai le pagine che utilizzano il termine “{{ .Title }}
 
 [pageTitle]
 other = "{{ .Name }} pagina"
+
+[menuToggle]
+other = "Menu"
+
+[translations]
+other = "Traduzioni"
+
+[updated]
+other = "Aggiornato"
+
+[calloutNote]
+other = "Nota"
+
+[calloutTip]
+other = "Suggerimento"
+
+[calloutImportant]
+other = "Importante"
+
+[calloutWarning]
+other = "Avvertenza"
+
+[calloutCaution]
+other = "Attenzione"
+
+[calloutDanger]
+other = "Pericolo"

@@ -47,3 +47,30 @@ other = "{{ .Count }} palabras"
 
 [pageTitle]
 other = "{{ .Name }} pagina"
+
+[menuToggle]
+other = "Menú"
+
+[translations]
+other = "Traducciones"
+
+[updated]
+other = "Actualizado"
+
+[calloutNote]
+other = "Nota"
+
+[calloutTip]
+other = "Consejo"
+
+[calloutImportant]
+other = "Importante"
+
+[calloutWarning]
+other = "Advertencia"
+
+[calloutCaution]
+other = "Precaución"
+
+[calloutDanger]
+other = "Peligro"

@@ -10,6 +10,9 @@ other = "Friss {{.Title }}"
 [readMore]
 other = "Részletek"
 
+[by]
+other = "Szerző"
+
 [whatsInThis]
 other = "{{ .Type }}"
 
@@ -20,13 +23,13 @@ other = "Ajánlott cikkek"
 other = "Név"
 
 [emailAddress]
-other = "E-mail cím"
+other = "E-mail-cím"
 
 [message]
 other = "Üzenet"
 
 [emailRequiredNote]
-other = "E-mail cím megadása kötelező."
+other = "E-mail-cím megadása kötelező."
 
 [send]
 other = "Küldés"
@@ -36,3 +39,30 @@ other = "Ezen a lapon a(z) {{ .Title }} kategóriába tartozó cikkeket találod
 
 [pageTitle]
 other = "{{ .Name }} oldal"
+
+[menuToggle]
+other = "Menü"
+
+[translations]
+other = "Fordítások"
+
+[updated]
+other = "Frissítve"
+
+[calloutNote]
+other = "Megjegyzés"
+
+[calloutTip]
+other = "Tipp"
+
+[calloutImportant]
+other = "Fontos"
+
+[calloutWarning]
+other = "Figyelmeztetés"
+
+[calloutCaution]
+other = "Vigyázat"
+
+[calloutDanger]
+other = "Veszély"

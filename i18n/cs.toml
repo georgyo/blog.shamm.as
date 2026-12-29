@@ -47,3 +47,30 @@ other = "{{ .Count }} slov"
 
 [pageTitle]
 other = "{{ .Name }} stránka"
+
+[menuToggle]
+other = "Menu"
+
+[translations]
+other = "Překlady"
+
+[updated]
+other = "Aktualizováno"
+
+[calloutNote]
+other = "Poznámka"
+
+[calloutTip]
+other = "Tip"
+
+[calloutImportant]
+other = "Důležité"
+
+[calloutWarning]
+other = "Varování"
+
+[calloutCaution]
+other = "Pozor"
+
+[calloutDanger]
+other = "Nebezpečí"

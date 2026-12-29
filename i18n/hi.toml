@@ -10,6 +10,9 @@ other = "हाल में {{.Title }}"
 [readMore]
 other = "और पढ़ें"
 
+[by]
+other = "लेखक"
+
 [whatsInThis]
 other = "इस में क्या है {{ .Type }}"
 
@@ -33,3 +36,30 @@ other = "भेजना"
 
 [taxonomyPageList]
 other = "नीचे आपको ऐसे पेज मिलेंगे जो वर्गीकरण शब्द का उपयोग करते हैं “{{ .Title }}”"
+
+[menuToggle]
+other = "मेनू"
+
+[translations]
+other = "अनुवाद"
+
+[updated]
+other = "अपडेट किया गया"
+
+[calloutNote]
+other = "नोट"
+
+[calloutTip]
+other = "सुझाव"
+
+[calloutImportant]
+other = "महत्वपूर्ण"
+
+[calloutWarning]
+other = "चेतावनी"
+
+[calloutCaution]
+other = "सावधानी"
+
+[calloutDanger]
+other = "खतरा"

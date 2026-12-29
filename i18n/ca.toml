@@ -44,3 +44,30 @@ other = "Lectura en {{ .Count }} minuts"
 [wordCount]
 one = "Una paraula"
 other = "{{ .Count }} paraules"
+
+[menuToggle]
+other = "Menú"
+
+[translations]
+other = "Traduccions"
+
+[updated]
+other = "Actualitzat"
+
+[calloutNote]
+other = "Nota"
+
+[calloutTip]
+other = "Consell"
+
+[calloutImportant]
+other = "Important"
+
+[calloutWarning]
+other = "Advertència"
+
+[calloutCaution]
+other = "Precaució"
+
+[calloutDanger]
+other = "Perill"

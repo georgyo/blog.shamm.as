@@ -47,3 +47,30 @@ other = "{{ .Count }} mots"
 
 [pageTitle]
 other = "pagina {{ .Name }}"
+
+[menuToggle]
+other = "Menú"
+
+[translations]
+other = "Traduccions"
+
+[updated]
+other = "Actualizat"
+
+[calloutNote]
+other = "Nòta"
+
+[calloutTip]
+other = "Astúcia"
+
+[calloutImportant]
+other = "Important"
+
+[calloutWarning]
+other = "Avertiment"
+
+[calloutCaution]
+other = "Atencion"
+
+[calloutDanger]
+other = "Dangièr"
