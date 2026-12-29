@@ -10,6 +10,9 @@ other = "最近 {{.Title }}"
 [readMore]
 other = "继续阅读"
 
+[by]
+other = "作者"
+
 [whatsInThis]
 other = "这个{{ .Type }}中有"
 
@@ -36,3 +39,30 @@ other = "标签为“{{ .Title }}”的页面如下"
 
 [pageTitle]
 other = "{{ .Name }} 页"
+
+[menuToggle]
+other = "菜单"
+
+[translations]
+other = "翻译"
+
+[updated]
+other = "更新于"
+
+[calloutNote]
+other = "注意"
+
+[calloutTip]
+other = "提示"
+
+[calloutImportant]
+other = "重要"
+
+[calloutWarning]
+other = "警告"
+
+[calloutCaution]
+other = "小心"
+
+[calloutDanger]
+other = "危险"

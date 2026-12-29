@@ -1,0 +1,93 @@
+{{ define "header" }}
+   {{/* We can override any block in the baseof file be defining it in the template */}}
+  {{/* @deprecated 2.21.0 remove in 3.0.0: include page-header.html directly (see #1120) */ -}}
+  {{ partials.Include "func/header/IncludeChecked.html" (collections.Dictionary "name" "page-header.html" "page" .) }}
+{{ end }}
+
+{{ define "main" }}
+  {{- $related_content := .Site.RegularPages.Related . -}}
+  {{- $needs_aside := or .Params.toc $related_content -}}
+  {{ $section := .Site.GetPage "section" .Section }}
+
+  {{/* Calculate a unique class for this post */}}
+  {{- $post_class := "" -}}
+  {{- with .File -}}
+    {{- $post_class = printf "page-%s" .ContentBaseName -}}
+  {{- end -}}
+
+  <article class="{{ $post_class }} flex-l {{ if $needs_aside }}mw8{{ else }}mw7{{ end }} center ph3 flex-wrap justify-between">
+    <header class="mt4 w-100">
+      {{- partials.Include "hook.html" ( dict "hook" "article/section-link"  "context" . ) -}}
+      {{- partials.IncludeCached "social/share.html" . . -}}
+      {{ if not (partials.Include "func/header/HasPageTitle.html" .) }}
+      <h1 class="f1 athelas mt3 mb1">
+        {{- .Title -}}
+      </h1>
+      {{ end }}
+      {{ with partials.Include "func/GetAuthors.html" . }}
+      <p class="tracked">{{ lang.Translate "by" }} <strong>{{ . }}</strong></p>
+      {{ end }}
+      {{ $show_date := partials.Include "func/ShowDate.html" (dict "page" . "key" "show_single_date") }}
+      {{ $show_lastmod := partials.Include "func/ShowLastmod.html" . }}
+      {{/*
+          Show "reading time" and "word count" but only if one of the following are true:
+          1) A global config `params` value is set `show_reading_time = true`
+          2) A section front matter value is set `show_reading_time = true`
+          3) A page front matter value is set `show_reading_time = true`
+        */}}
+      {{ $show_reading_time := or (compare.Eq (.Param "show_reading_time") true) (compare.Eq $section.Params.show_reading_time true) }}
+      {{ if or $show_date $show_lastmod $show_reading_time }}
+      {{/* The CSS of ananke-post-meta adds the dashes between the items, and hides them at the start of a line. */}}
+      <div class="ananke-post-meta pv4 f6 tracked">
+        <div class="flex flex-wrap">
+          {{/* Hugo uses Go's date formatting is set by example. Here are two formats */}}
+          {{ if $show_date }}
+          <time {{ fmt.Printf `datetime="%s"` (.Date.Format "2006-01-02T15:04:05Z07:00") | safe.HTMLAttr }}>
+            {{- .Date | time.Format (compare.Default "January 2, 2006" .Site.Params.date_format) -}}
+          </time>
+          {{ end }}
+          {{ if $show_lastmod }}
+          <span>{{ lang.Translate "updated" }} <time {{ fmt.Printf `datetime="%s"` (.Lastmod.Format "2006-01-02T15:04:05Z07:00") | safe.HTMLAttr }}>
+            {{- .Lastmod | time.Format (compare.Default "January 2, 2006" .Site.Params.date_format) -}}
+          </time></span>
+          {{ end }}
+          {{ if $show_reading_time }}
+          {{ $readingTime := .ReadingTime }}
+          {{ with .Site.Params.reading_speed }}
+            {{ $readingTime = div (float $.WordCount) . }}
+            {{ $readingTime = math.Ceil $readingTime }}
+            {{ $readingTime = int $readingTime }}
+          {{ end }}
+          <span>{{ lang.Translate "readingTime" $readingTime }}</span>
+          <span>{{ lang.Translate "wordCount" .WordCount }}</span>
+          {{ end }}
+        </div>
+      </div>
+      {{ end }}
+    </header>
+    <div class="nested-copy-line-height lh-copy hyphenate {{ $.Param "post_content_classes"  | compare.Default "serif"}} f4 nested-links {{ $.Param "text_color" | compare.Default "mid-gray" }} {{ compare.Conditional (compare.Eq $.Site.Language.Direction "rtl") "pl4-l" "pr4-l" }} {{ if $needs_aside }}w-two-thirds-l{{ else }}w-100-l{{ end }}">
+      {{- partials.Include "hook.html" (dict "hook" "content-before" "context" .) -}}
+      {{- .Content -}}
+      {{- partials.Include "hook.html" (dict "hook" "content-after" "context" .) -}}
+      {{- partials.Include "categories.html" . -}}
+      {{- partials.Include "tags.html" . -}}
+      {{ if .Site.Config.Services.Disqus.Shortname }}
+      <div class="mt6 instapaper_ignoref">
+        {{/* former internal template */}}
+        {{ partials.Include "disqus.html" . }}
+      </div>
+      {{ end }}
+      {{ if .Site.Params.commentoEnable }}
+      <div class="mt6 instapaper_ignoref">
+        {{- partials.Include "commento.html" . -}}
+      </div>
+      {{ end }}
+    </div>
+    {{- if $needs_aside -}}
+    <aside class="w-30-l mt6-l">
+      {{- partials.Include "menu-contextual.html" . -}}
+    </aside>
+    {{- end -}}
+
+  </article>
+{{ end }}

@@ -10,6 +10,9 @@ other = "Senaste {{.Title }}"
 [readMore]
 other = "läs mer"
 
+[by]
+other = "Av"
+
 [whatsInThis]
 other = "Innehåll i {{ .Type }}"
 
@@ -36,3 +39,30 @@ other = "Nedan hittar du alla sidor som är taggade “{{ .Title }}”"
 
 [pageTitle]
 other = "{{ .Name }} sida"
+
+[menuToggle]
+other = "Meny"
+
+[translations]
+other = "Översättningar"
+
+[updated]
+other = "Uppdaterad"
+
+[calloutNote]
+other = "Obs"
+
+[calloutTip]
+other = "Tips"
+
+[calloutImportant]
+other = "Viktigt"
+
+[calloutWarning]
+other = "Varning"
+
+[calloutCaution]
+other = "Försiktighet"
+
+[calloutDanger]
+other = "Fara"

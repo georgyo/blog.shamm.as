@@ -10,6 +10,9 @@ other = "最近の {{.Title }}"
 [readMore]
 other = "もっと読む"
 
+[by]
+other = "著者"
+
 [whatsInThis]
 other = "この記事の概要"
 
@@ -44,3 +47,30 @@ other = "{{ .Count }} 文字"
 
 [pageTitle]
 other = "{{ .Name }} ページ"
+
+[menuToggle]
+other = "メニュー"
+
+[translations]
+other = "翻訳"
+
+[updated]
+other = "更新日"
+
+[calloutNote]
+other = "注記"
+
+[calloutTip]
+other = "ヒント"
+
+[calloutImportant]
+other = "重要"
+
+[calloutWarning]
+other = "警告"
+
+[calloutCaution]
+other = "注意"
+
+[calloutDanger]
+other = "危険"

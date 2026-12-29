@@ -39,3 +39,30 @@ other = "Below you will find pages that utilize the taxonomy term “{{ .Title }
 
 [pageTitle]
 other = "{{ .Name }} side"
+
+[menuToggle]
+other = "Meny"
+
+[translations]
+other = "Oversettelser"
+
+[updated]
+other = "Oppdatert"
+
+[calloutNote]
+other = "Merk"
+
+[calloutTip]
+other = "Tips"
+
+[calloutImportant]
+other = "Viktig"
+
+[calloutWarning]
+other = "Advarsel"
+
+[calloutCaution]
+other = "Forsiktig"
+
+[calloutDanger]
+other = "Fare"

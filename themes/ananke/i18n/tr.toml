@@ -10,6 +10,9 @@ other = "Güncel {{.Title }}"
 [readMore]
 other = "daha fazla oku"
 
+[by]
+other = "Yazar"
+
 [whatsInThis]
 other = "Bu {{ .Type }} ne içeriyor"
 
@@ -36,3 +39,30 @@ other = "Aşağıda, “{{ .Title }}” sınıflandırma terimini kullanan sayfa
 
 [pageTitle]
 other = "{{ .Name }} sayfa"
+
+[menuToggle]
+other = "Menü"
+
+[translations]
+other = "Çeviriler"
+
+[updated]
+other = "Güncellendi"
+
+[calloutNote]
+other = "Not"
+
+[calloutTip]
+other = "İpucu"
+
+[calloutImportant]
+other = "Önemli"
+
+[calloutWarning]
+other = "Uyarı"
+
+[calloutCaution]
+other = "Dikkat"
+
+[calloutDanger]
+other = "Tehlike"

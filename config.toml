@@ -1,6 +1,6 @@
 #baseurl = "https://blog.shamm.as"
 baseurl = "/"
-languageCode = "en-us"
+locale = "en-us"
 Title = "George Shammas"
 # Copyright notice. This is displayer in the footer.
 # copyright = "All rights reserved"
