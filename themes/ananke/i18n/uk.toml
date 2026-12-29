@@ -10,6 +10,9 @@ other = "Нещодавні {{.Title }}"
 [readMore]
 other = "читати далі"
 
+[by]
+other = "Автор"
+
 [whatsInThis]
 other = "Зміст {{ .Type }}"
 
@@ -36,3 +39,30 @@ other = "Below you will find pages that utilize the taxonomy term “{{ .Title }
 
 [pageTitle]
 other = "{{ .Name }} сторінки"
+
+[menuToggle]
+other = "Меню"
+
+[translations]
+other = "Переклади"
+
+[updated]
+other = "Оновлено"
+
+[calloutNote]
+other = "Примітка"
+
+[calloutTip]
+other = "Порада"
+
+[calloutImportant]
+other = "Важливо"
+
+[calloutWarning]
+other = "Попередження"
+
+[calloutCaution]
+other = "Обережно"
+
+[calloutDanger]
+other = "Небезпека"

@@ -2,7 +2,7 @@
 other = "Mais"
 
 [allTitle]
-other = "Todo o {{.Title }}"
+other = "Tudo de {{.Title }}"
 
 [recentTitle]
 other = "{{.Title }} Recentes"
@@ -39,3 +39,30 @@ other = "Abaixo você encontrará as páginas que utilizam o termo de taxonomia 
 
 [pageTitle]
 other = "{{ .Name }} página"
+
+[menuToggle]
+other = "Menu"
+
+[translations]
+other = "Traduções"
+
+[updated]
+other = "Atualizado"
+
+[calloutNote]
+other = "Nota"
+
+[calloutTip]
+other = "Dica"
+
+[calloutImportant]
+other = "Importante"
+
+[calloutWarning]
+other = "Aviso"
+
+[calloutCaution]
+other = "Cuidado"
+
+[calloutDanger]
+other = "Perigo"

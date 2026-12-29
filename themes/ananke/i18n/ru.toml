@@ -10,6 +10,9 @@ other = "Недавние {{.Title }}"
 [readMore]
 other = "читать дальше"
 
+[by]
+other = "Автор"
+
 [whatsInThis]
 other = "Содержание {{ .Type }}"
 
@@ -36,3 +39,30 @@ other = "Ниже вы найдете страницы, на которых ис
 
 [pageTitle]
 other = "{{ .Name }} страница"
+
+[menuToggle]
+other = "Меню"
+
+[translations]
+other = "Переводы"
+
+[updated]
+other = "Обновлено"
+
+[calloutNote]
+other = "Примечание"
+
+[calloutTip]
+other = "Совет"
+
+[calloutImportant]
+other = "Важно"
+
+[calloutWarning]
+other = "Предупреждение"
+
+[calloutCaution]
+other = "Осторожно"
+
+[calloutDanger]
+other = "Опасность"

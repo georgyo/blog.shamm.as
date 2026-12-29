@@ -10,6 +10,9 @@ other = "Recente {{.Title }}"
 [readMore]
 other = "meer lezen"
 
+[by]
+other = "Door"
+
 [whatsInThis]
 other = "Inhoud van deze {{ .Type }}"
 
@@ -36,3 +39,30 @@ other = "Below you will find pages that utilize the taxonomy term “{{ .Title }
 
 [pageTitle]
 other = "{{ .Name }} pagina"
+
+[menuToggle]
+other = "Menu"
+
+[translations]
+other = "Vertalingen"
+
+[updated]
+other = "Bijgewerkt"
+
+[calloutNote]
+other = "Opmerking"
+
+[calloutTip]
+other = "Tip"
+
+[calloutImportant]
+other = "Belangrijk"
+
+[calloutWarning]
+other = "Waarschuwing"
+
+[calloutCaution]
+other = "Let op"
+
+[calloutDanger]
+other = "Gevaar"
