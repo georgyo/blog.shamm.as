@@ -19,17 +19,22 @@ jobs:
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
     - name: Checkout Repository
-      uses: actions/checkout@v2
+      uses: actions/checkout@v7
       with:
         lfs: true
         submodules: true
     - name: Checkout LFS objects
       run: git lfs checkout
-    - name: Hugo Actions
-      uses: srt32/hugo-action@v0.0.3
+    - name: Install Nix
+      uses: cachix/install-nix-action@v32
+    - name: Build site
+      run: |
+        nix build -L
+        mkdir -p public
+        cp -rL --no-preserve=mode result/. public/
 
     - name: Archive production artifacts
-      uses: actions/upload-artifact@v2
+      uses: actions/upload-artifact@v7
       with:
         name: public
         path: public
@@ -39,7 +44,7 @@ jobs:
     needs: build
     steps:
       - name: Download build artifacts
-        uses: actions/download-artifact@v2
+        uses: actions/download-artifact@v8
         with:
           name: public
           path: /tmp/public
@@ -66,7 +71,7 @@ jobs:
     steps:
       - name: Download build artifacts
         id: fetch
-        uses: actions/download-artifact@v2
+        uses: actions/download-artifact@v8
         with:
           name: public
           path: .
