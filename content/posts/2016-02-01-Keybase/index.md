@@ -5,6 +5,7 @@ description = "Keybase has a good idea for proving who owns a key, but it is cen
 categories = ["crypto"]
 date = 2016-02-01
 tags = ["crypto", "pgp", "keybase"]
+featured_image = "featured.jpg"
 +++
 
 Key distribution is hard, no doubt about that. Keybase has a pretty good idea on its head, but falls on its face at the finish line.

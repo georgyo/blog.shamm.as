@@ -5,6 +5,7 @@ description = "Why the popular claims about bitcoin, from ending banks to replac
 categories = []
 date = 2016-01-16
 tags = ["bitcoin", "cryptocurrencies"]
+featured_image = "featured.jpg"
 +++
 
 If you ask 10 different people what bitcoin is, you will get at least 10 different answers. I say at least 10, because many people have several different answers. For

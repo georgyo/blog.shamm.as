@@ -5,6 +5,7 @@ description = "The Xbox One is full of potential, but slow app launches and miss
 date = 2013-12-31T08:49:05+00:00
 categories = []
 tags = []
+featured_image = "featured.jpg"
 +++
 
 The Xbox One is a device that is so chock-full of potential that seems to be setting itself up for a failure. One that is of its own doing, and one that Microsoft as a

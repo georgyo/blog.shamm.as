@@ -6,7 +6,7 @@ categories = ["networking"]
 date = 2021-01-18
 tags = ["tor"]
 draft = false
-featured_image = "/images/glow_plugs/header.jpg"
+featured_image = "featured.jpg"
 +++
 
 

@@ -6,7 +6,7 @@ categories = ["infrastructure"]
 date = 2020-10-10
 tags = ["ifconfig.io", "microservices"]
 draft = true
-featured_image = "/images/glow_plugs/header.jpg"
+featured_image = "featured.jpg"
 +++
 
 I created [ifconfig.io][0] about 6 years ago, and over the years it has needed almost zero scaling. At its peak it was getting ~980 million requests per day, and currently is about ~540 million a day. That equates to about 5-9k requests per second, with an all-time peak of 14krps. That is enough requests to make even the simplest service struggle. This service costs $80 a month to run. Running what is basically an echo service isn't that interesting, but anything at scale often is.

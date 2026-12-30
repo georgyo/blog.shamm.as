@@ -5,6 +5,7 @@ description = "SSH keys are everywhere and most of them can encrypt, so why not 
 categories = ["crypto"]
 date = 2016-01-23
 tags = ["SSH", "crypto"]
+featured_image = "featured.jpg"
 +++
 
 The other day, my friend was asking how to encrypt a file with a public key. I assumed he meant a PGP key, but he was actually talking about ssh keys. A quick google shows

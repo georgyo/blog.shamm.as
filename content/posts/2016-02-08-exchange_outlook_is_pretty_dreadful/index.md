@@ -5,6 +5,7 @@ description = "Why Outlook falls apart on busy mailing lists, and how Evolution'
 categories = ["productivity"]
 date = 2016-02-08
 tags = ["email", "outlook"]
+featured_image = "featured.jpg"
 +++
 
 I recently started at a company that uses exchange for email, and enforces that you use the exchange connectors. This means no IMAP or POP; only MAPI and EWS. I have
