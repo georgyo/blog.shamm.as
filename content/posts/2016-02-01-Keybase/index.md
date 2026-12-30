@@ -2,7 +2,7 @@
 layout = "post"
 title = "Keybase?"
 tagline = ""
-description = ""
+description = "Keybase has a good idea for proving who owns a key, but it is centralized and incompatible with existing PGP tools."
 categories = ["crypto"]
 date = 2016-02-01
 tags = ["crypto", "pgp", "keybase"]

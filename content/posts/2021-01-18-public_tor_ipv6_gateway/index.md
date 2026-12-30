@@ -2,8 +2,8 @@
 layout = "post"
 title = "Public TOR IPv6 Only Gateway"
 tagline = ""
-description = ""
-categories = [""]
+description = "Giving every Tor onion address a public IPv6 address using Tor, CoreDNS and nftables."
+categories = ["networking"]
 date = 2021-01-18
 tags = ["tor"]
 draft = false

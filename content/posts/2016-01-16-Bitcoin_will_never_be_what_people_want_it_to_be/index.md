@@ -2,7 +2,7 @@
 layout = "post"
 title = "Bitcoin will never be what people want it to be"
 tagline = "The Bad Parts"
-description = ""
+description = "Why the popular claims about bitcoin, from ending banks to replacing fiat currencies, don't hold up."
 categories = []
 date = 2016-01-16
 tags = ["bitcoin", "cryptocurrencies"]

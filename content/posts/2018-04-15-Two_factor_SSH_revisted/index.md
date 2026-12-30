@@ -2,7 +2,7 @@
 layout = "post"
 title = "Two factor for SSH, revisited"
 tagline = ""
-description = ""
+description = "Why Google Authenticator is a poor second factor for SSH across many servers and users, and some alternatives."
 categories = ["security"]
 date = 2018-04-15
 tags = ["SSH", "security", "twofactor"]

@@ -2,7 +2,7 @@
 layout = "post"
 title = "Xbox One"
 tagline = "The Bad Parts"
-description = ""
+description = "The Xbox One is full of potential, but slow app launches and missing social features make it a step back from the 360."
 date = 2013-12-31T08:49:05+00:00
 categories = []
 tags = []
