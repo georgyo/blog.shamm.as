@@ -1,7 +1,6 @@
 +++
 layout = "post"
 title = "SSHCRYPT"
-tagline = ""
 description = "SSH keys are everywhere and most of them can encrypt, so why not use them to send someone a file?"
 categories = ["crypto"]
 date = 2016-01-23

@@ -1,7 +1,6 @@
 +++
 layout = "post"
 title = "Exchange/Outlook is pretty dreadful."
-tagline = ""
 description = "Why Outlook falls apart on busy mailing lists, and how Evolution's search folders fixed my inbox."
 categories = ["productivity"]
 date = 2016-02-08

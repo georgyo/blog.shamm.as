@@ -1,7 +1,6 @@
 +++
 layout = "post"
 title = "Running a service that gets 16 billion hits a month for $80"
-tagline = ""
 description = "How ifconfig.io serves 16 billion requests a month from a single $80 VM, and what it would cost on the big clouds."
 categories = ["infrastructure"]
 date = 2020-10-10
