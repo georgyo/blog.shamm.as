@@ -5,6 +5,7 @@ description = "Why Google Authenticator is a poor second factor for SSH across m
 categories = ["security"]
 date = 2018-04-15
 tags = ["SSH", "security", "twofactor"]
+featured_image = "featured.jpg"
 +++
 
 There are a great many guides that are using google authentication as a two factor source for SSH, and this is fine for one off servers where you are the one and only
