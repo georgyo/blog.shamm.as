@@ -1,9 +1,8 @@
 +++
 layout = "post"
 title = "Public TOR IPv6 Only Gateway"
-tagline = ""
-description = ""
-categories = [""]
+description = "Giving every Tor onion address a public IPv6 address using Tor, CoreDNS and nftables."
+categories = ["networking"]
 date = 2021-01-18
 tags = ["tor"]
 draft = false
@@ -11,17 +10,17 @@ featured_image = "/images/glow_plugs/header.jpg"
 +++
 
 
-These days, I feel like TOR is really getting pushed as only a method for anonymous internet browsing; almost entirely focused on HTTP. However TOR hidden services are really neat. They are the opposite of the client use case  of TOR and are for server anonymity. The problem with TOR hidden services is that they require the clients to run the TOR software to view at all. Worse, for connecting to any other service besides HTTP requires jumping over some significant hurdles. The client side configuration for visiting hidden services is actually _harder_ than the server side configuration.
+These days, I feel like TOR is really getting pushed as only a method for anonymous internet browsing; almost entirely focused on HTTP. However TOR hidden services are really neat. They are the opposite of the client use case of TOR and are for server anonymity. The problem with TOR hidden services is that they require the clients to run the TOR software to view at all. Worse, for connecting to any other service besides HTTP requires jumping over some significant hurdles. The client side configuration for visiting hidden services is actually _harder_ than the server side configuration.
 
 There isn’t a great way for clients who don’t care about anonymity to access a hidden service in a similar fashion as TOR clients connecting to a public and known client. That’s not entirely true, there are public HTTP proxies like https://onion.ws or https://www.tor2web.org/ that are pretty decent. And those services go a step further by adding SSL and rewriting onion URLs so they work behind the proxy.
 
-But what if you wanted to run a hidden SSH, IRC, or any non HTTP application but also wanted clear net visitors to be able to access your service. That is very difficult.  But what if we could give every TOR onion address an IPv6 address? Well TOR has this functionality built right into it!
+But what if you wanted to run a hidden SSH, IRC, or any non HTTP application but also wanted clear net visitors to be able to access your service. That is very difficult. But what if we could give every TOR onion address an IPv6 address? Well TOR has this functionality built right into it!
 
 ## Enter onion.contact
 
-I present to you https://onion.contact, similar to http://onion.ws, just adding .contact to the end of an onion address will forward the connection to the hidden server. Unlike onion.ws it gives each and every hidden services it’s own IPv6 address and the DNS results are secured with DNSSEC.
+I present to you https://onion.contact, similar to http://onion.ws, just adding .contact to the end of an onion address will forward the connection to the hidden server. Unlike onion.ws it gives each and every hidden service its own IPv6 address and the DNS results are secured with DNSSEC.
 
-This enables the following use cases which were all impossible before hand without using the tor software directly.
+This enables the following use cases which were all impossible beforehand without using the tor software directly.
 
 ### Examples, these require IPv6 connectivity.
 
@@ -49,24 +48,24 @@ This also means you can run a hidden mail server that can receive mail from the 
 
 No. Maybe? It's complicated.
 
-If you're a client and you want to connect to a service, you should likely use TOR and set things up properly. However if want to run a service where you want to be anonomus but visting the site won't endager your users, then this might be a tool for you.
+If you're a client and you want to connect to a service, you should likely use TOR and set things up properly. However if you want to run a service where you want to be anonymous but visiting the site won't endanger your users, then this might be a tool for you.
 
-If you're just going to run a static website, there are plenty of free static hosting websites that are reachable over TOR and don't require any identifying information. Those are much better tools for that task. However dynamic content that can actually handle any load is much harder to find anonomus solutions.
+If you're just going to run a static website, there are plenty of free static hosting websites that are reachable over TOR and don't require any identifying information. Those are much better tools for that task. However, for dynamic content that can actually handle any load, it is much harder to find anonymous solutions.
 
 ## Fine print / Drawbacks
 
 There are a few downsides to this method.
 
 - This provides no client side anonymity, IE people can see your DNS requests and that you are connecting here.
-- The IPv6 addresses are only gaurenteed to stick around for 60 seconds. They are much less likely to change that that, but they will change from time to time.
+- The IPv6 addresses are only guaranteed to stick around for 60 seconds. They are much less likely to change than that, but they will change from time to time.
 - Most TOR services won't have SSL (and shouldn't) but even those that do will likely have the cert for a different domain, expect errors.
 - It's running on one (underpowered) VM. It will be very easy to take it down with requests if it becomes popular.
-- I listed mail as an example use case. Most spam prevention is based on the source IP. You will have to figure out how to filter you're mail much more effectively.
-- Myself and the server live in the USA. I will cave to any legal presure, this is a project I'm doing for fun.
+- I listed mail as an example use case. Most spam prevention is based on the source IP. You will have to figure out how to filter your mail much more effectively.
+- The server and I live in the USA. I will cave to any legal pressure, this is a project I'm doing for fun.
 
 ## Okay, how is this implemented?
 
-The setup is rather simple, there isn't a lot of moving parts.
+The setup is rather simple, there aren't a lot of moving parts.
 
 - An IPv6 Block is routed to the server.
 - TOR acts as a transparent proxy and DNS server

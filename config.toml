@@ -1,5 +1,4 @@
-#baseurl = "https://blog.shamm.as"
-baseurl = "/"
+baseurl = "https://blog.shamm.as/"
 locale = "en-us"
 Title = "George Shammas"
 # Copyright notice. This is displayer in the footer.
@@ -7,36 +6,25 @@ Title = "George Shammas"
 theme = "ananke"
 
 [params]
-  paginate = 10
-  # Social accounts. Link to these accounts are displayed in the header and
-  # footer
-  twitter = "https://twitter.com/georgyo"
-  facebook = "https://facebook.com/shammas"
-  instagram = "https://www.instagram.com/ge0rgy0/"
-  # googleplus = "Your Google+ account URL" # https://plus.google.com/u/0/xxxxxx
-  github = "https://github.com/georgyo"
-  gitlab = "https://gitlab.com/georgyo"
-  # npm = "Your npm username"
-  # codepen = "Your CodePen username"
-  # dribbble = "Your Dribbble username"
-  # fivehundredpx = "Your 500px username" # 500px
-  flickr = "georgyo"
-  # pinterest = "Your Pinterest username"
-  # tumblr = "Your Tumblr username"
-  # vimeo = "Your Vimeo username"
-  # youtube = "Your YouTube username"
-  linkedin = "https://www.linkedin.com/in/georgeshammas/"
-  # Disqus shortname
-  disqus = "shammas"
-  # Google Analytics API key.
-  # ga_api_key = "Your Google Analytics tracking id"
-  # Logo image. This is displayed ogp image.
-  logo = "/path/to/logo"
-  favicon = "/path/to/favicon"
-
   background_color_class = "bg-black"
-  featured_image = "/images/2020-07-04_fireworks_header.jpg"
   recent_posts_number = 2
+
+# Links to these accounts are displayed in the header and footer.
+[params.ananke.social.follow]
+  networks = ["github", "gitlab", "linkedin", "twitter", "facebook", "instagram"]
+
+[params.ananke.social.github]
+  username = "georgyo"
+[params.ananke.social.gitlab]
+  username = "georgyo"
+[params.ananke.social.linkedin]
+  profilelink = "https://www.linkedin.com/in/georgeshammas/"
+[params.ananke.social.twitter]
+  username = "georgyo"
+[params.ananke.social.facebook]
+  username = "shammas"
+[params.ananke.social.instagram]
+  username = "ge0rgy0"
 
 [[menu.main]]
     name = "Blog"
