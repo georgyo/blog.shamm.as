@@ -25,11 +25,10 @@ jobs:
       uses: actions/checkout@v7
       with:
         lfs: true
-        submodules: true
     - name: Checkout LFS objects
       run: git lfs checkout
     - name: Install Nix
-      uses: NixOS/nix-installer-action@main
+      uses: NixOS/nix-installer-action@a327cb1833c3e1477682d112e58a40b219d22b78 # v1.1.1
       with:
         extra-conf: |
           extra-experimental-features = ca-derivations
@@ -42,6 +41,21 @@ jobs:
         nix build -L
         mkdir -p public
         cp -rL --no-preserve=mode result/. public/
+
+    - name: Check internal links
+      run: |
+        nix run --inputs-from . nixpkgs#lychee -- \
+          --offline --no-progress --index-files index.html \
+          --root-dir "$PWD/public" \
+          --remap "https://blog.shamm.as file://$PWD/public" \
+          'public/**/*.html'
+
+    # Only looks at the built site, so drafts are free to contain TKs.
+    - name: Warn about leftover TKs
+      run: |
+        grep -rlw TK public --include='*.html' | while read -r page; do
+          echo "::warning::Leftover TK in $page"
+        done
 
     - name: Archive production artifacts
       uses: actions/upload-artifact@v7
